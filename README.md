@@ -1,2 +1,1 @@
-# pc-speeder-q8
-PC Speeder Q8
+<h1 align="center">PC Speeder Q8</h1><p align="center"><a href="https://github.com/abosaldom/pc-speeder-q8/releases/latest/download/PC-Speeder-Q8-Setup.msi"><img src="download.svg" width="420" alt="Download PC Speeder Q8"></a></p><p align="center" dir="rtl">تسريع وتنظيف لويندوز 10 و 11.<br><b>1.</b> اضغط زر التحميل.<br><b>2.</b> افتح الملف اللي نزل.<br><b>3.</b> يثبّت نفسه، وتلقى أيقونته على سطح المكتب.</p><p align="center">Speeds up and cleans Windows 10 and 11.<br><b>1.</b> Press Download.<br><b>2.</b> Open the file you got.<br><b>3.</b> It installs itself and puts its icon on your desktop.</p>
